@@ -4,9 +4,9 @@ no more than 2 minutes to run your first test.
 2. Download the cli-exe in this folder
 3. Create test file FirstTest.json (see json on the bottom)
 4. run this command on powershell/cmd terminal
-`
-.\Spider-cli.exe -t "C:\demoWebTest\sample1\FirstTest.json"
-`
+=.\Spider-cli.exe -t "C:\demoWebTest\sample1\FirstTest.json"=
+
+
 ***
 
 `
