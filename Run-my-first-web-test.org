@@ -120,6 +120,7 @@ no more than 2 minutes to run your first test.
 Bonus
 If you want to visualize the html report.
 Add a default templated file "Templates\DefaultTemplate.html"
+
 `
 <html>
 
