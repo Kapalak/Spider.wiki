@@ -11,4 +11,4 @@ it run the tests, and generate an execution reports:
 - pdf reports
 - nunit test results (in progress)
 
-https://github.com/Kapalak/Spider/blob/master/Spider.Documentation/Images/spider-cli.png?raw=true
+![](https://github.com/Kapalak/Spider/blob/master/Spider.Documentation/Images/spider-cli.png?raw=true)
