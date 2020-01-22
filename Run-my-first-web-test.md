@@ -119,67 +119,8 @@ no more than 2 minutes to run your first test.
 Bonus
 If you want to visualize the html report.
 Add a default templated file "Templates\DefaultTemplate.html"
+[Default Template](https://github.com/Kapalak/Spider/blob/master/Spider.Tests/Templates/DefaultTemplate.html)
 
-`
-<html>
-
-<head>
-        <style>
-            tr:hover {background-color: #f5f5f5;}
-            tr:nth-child(even) {background-color: #f2f2f2;}
-            th {
-                background-color: #4CAF50;
-                color: white;
-            }
-        </style>
-        <title>Automated Web Test</title>
-        <img src="https://pbs.twimg.com/profile_images/983650222000701442/OE0gWKtI_400x400.jpg" height="100" width="100" />
-</head>
-
-<body>
-    <div style="overflow-x:auto;">
-        <table style="border: 1px solid black;">
-            <thead>
-                <tr>
-                    <th>Name</th>
-                    <th>Status</th>
-                    <th>Steps</th>
-                </tr>
-
-            </thead>
-            <tbody>
-                {{#Reports}}
-                <tr>
-                    <td>{{Name}}</td>
-                    <td>{{Status}}</td>
-                    <td>
-                        <div style="overflow-x:auto;">
-                            <table style="border: 1px solid black;">
-                                <tr>
-                                    <th>Name</th>
-                                    <th>Status</th>
-                                    <th>Screenshot</th>
-                                </tr>
-                                {{#Steps}}
-                                <tr>
-                                    <td>{{Name}}</td>
-                                    <td>{{Status}}</td>
-                                    <td> {{#ImageBase64}} <img src="data:image/png;base64, {{ImageBase64}}" width="50"
-                                            height="50" /> {{/ImageBase64}}</td>
-                                </tr>
-                                {{/Steps}}
-                            </table>
-                        </div>
-                    </td>
-                </tr>
-                {{/Reports}}
-            </tbody>
-        </table>
-    </div>
-</body>
-
-</html>
-`
 5. run the same command with additional params
 `
 .\Spider-cli.exe -t "C:\demoWebTest\sample1\FirstTest.json" -r C:\demoWebTest\Templates\DefaultTemplate.html 
